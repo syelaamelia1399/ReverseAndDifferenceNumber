@@ -1,0 +1,14 @@
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\bin\Debug\net8.0\ReverseAndDifferenceNumber.exe
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\bin\Debug\net8.0\ReverseAndDifferenceNumber.deps.json
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\bin\Debug\net8.0\ReverseAndDifferenceNumber.runtimeconfig.json
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\bin\Debug\net8.0\ReverseAndDifferenceNumber.dll
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\bin\Debug\net8.0\ReverseAndDifferenceNumber.pdb
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\obj\Debug\net8.0\ReverseAndDifferenceNumber.GeneratedMSBuildEditorConfig.editorconfig
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\obj\Debug\net8.0\ReverseAndDifferenceNumber.AssemblyInfoInputs.cache
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\obj\Debug\net8.0\ReverseAndDifferenceNumber.AssemblyInfo.cs
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\obj\Debug\net8.0\ReverseAndDifferenceNumber.csproj.CoreCompileInputs.cache
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\obj\Debug\net8.0\ReverseAndDifferenceNumber.dll
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\obj\Debug\net8.0\refint\ReverseAndDifferenceNumber.dll
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\obj\Debug\net8.0\ReverseAndDifferenceNumber.pdb
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\obj\Debug\net8.0\ReverseAndDifferenceNumber.genruntimeconfig.cache
+C:\TEST\ReverseAndDifferenceNumber\ReverseAndDifferenceNumber\obj\Debug\net8.0\ref\ReverseAndDifferenceNumber.dll
